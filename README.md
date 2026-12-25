@@ -8,6 +8,58 @@ FixFlow provides a centralized platform for managing maintenance activities in u
 
 The system connects requesters, administrators, and technicians through dedicated dashboards and structured maintenance workflows.
 
+## Screenshots
+
+Explore the FixFlow interface across its three user roles.
+
+### Administrator Dashboard
+
+![Admin Dashboard](public/screenshots/01-admin-dashboard.png)
+
+### Maintenance Management
+
+![Maintenance Requests](public/screenshots/02-maintenance-requests.png)
+
+![Request Details](public/screenshots/03-request-details.png)
+
+![Technician Assignment](public/screenshots/13-technician-assignment.png)
+
+### User Management
+
+![User Management](public/screenshots/04-user-management.png)
+
+### Reports & Analytics
+
+![Reports and Analytics](public/screenshots/05-reports-analytics.png)
+
+### Activity History
+
+![Activity History](public/screenshots/06-activity-history.png)
+
+### Technician Dashboard
+
+![Technician Dashboard](public/screenshots/07-technician-dashboard.png)
+
+### Technician Task Management
+
+![Technician Task Details](public/screenshots/08-technician-task-details.png)
+
+### Requester Dashboard
+
+![Requester Dashboard](public/screenshots/09-requester-dashboard.png)
+
+### Request Submission and Tracking
+
+![Requester Request Details](public/screenshots/10-requester-request-details.png)
+
+### Notifications
+
+![Notifications](public/screenshots/11-notifications.png)
+
+### Authentication
+
+![Login Page](public/screenshots/12-login.png)
+
 ## Key Features
 
 ### Role-Based Dashboards
